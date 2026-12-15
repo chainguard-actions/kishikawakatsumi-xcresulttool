@@ -4,8 +4,13 @@
   "version": "v1.6.0",
   "commit_sha": "291e4dcc86d3d4bbf817404a666ddb7ffc502e80",
   "url": "https://github.com/kishikawakatsumi/xcresulttool",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/kishikawakatsumi/xcresulttool/v1.6.0/sha256-0307bbf9ddec0b4d8900a19ad02a0dbcde0ef58b655c20a1480225dff557e335.tar.gz",
+    "sha256": "0307bbf9ddec0b4d8900a19ad02a0dbcde0ef58b655c20a1480225dff557e335",
+    "size_bytes": 508613
+  }
 }
